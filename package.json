@@ -1,0 +1,18 @@
+{
+  "name": "pws-maestro-pruebas",
+  "version": "1.0.0",
+  "description": "Mini proyecto para pruebas funcionales con Selenium y pruebas de seguridad OWASP",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test:selenium": "node tests/selenium_test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "selenium-webdriver": "^4.22.0"
+  }
+}
